@@ -4,7 +4,7 @@ OtrosLogViewer is software for analyzing an application's logs and stack traces.
 It's a tool for interactive, not unattended, log monitoring.
 
 ## Requirements:
-  * Java 6
+  * Java 8
 
 ## Features of OtrosLogViewer
   * Loads logs from **remote** servers using **ftp**, **sftp**, **ssh**, **samba** and others ([supported file systems](http://commons.apache.org/vfs/filesystems.html))
